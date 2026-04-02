@@ -1,0 +1,14 @@
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\bin\Debug\net10.0-windows\Lab4_Sender.exe
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\bin\Debug\net10.0-windows\Lab4_Sender.deps.json
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\bin\Debug\net10.0-windows\Lab4_Sender.runtimeconfig.json
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\bin\Debug\net10.0-windows\Lab4_Sender.dll
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\bin\Debug\net10.0-windows\Lab4_Sender.pdb
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\obj\Debug\net10.0-windows\Lab4_Sender.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\obj\Debug\net10.0-windows\Lab4_Sender.AssemblyInfoInputs.cache
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\obj\Debug\net10.0-windows\Lab4_Sender.AssemblyInfo.cs
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\obj\Debug\net10.0-windows\Lab4_Sender.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\obj\Debug\net10.0-windows\Lab4_Sender.dll
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\obj\Debug\net10.0-windows\refint\Lab4_Sender.dll
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\obj\Debug\net10.0-windows\Lab4_Sender.pdb
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\obj\Debug\net10.0-windows\Lab4_Sender.genruntimeconfig.cache
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Sender\obj\Debug\net10.0-windows\ref\Lab4_Sender.dll

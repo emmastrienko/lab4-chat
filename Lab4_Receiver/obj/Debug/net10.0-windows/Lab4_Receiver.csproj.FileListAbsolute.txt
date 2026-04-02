@@ -1,0 +1,14 @@
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\bin\Debug\net10.0-windows\Lab4_Receiver.exe
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\bin\Debug\net10.0-windows\Lab4_Receiver.deps.json
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\bin\Debug\net10.0-windows\Lab4_Receiver.runtimeconfig.json
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\bin\Debug\net10.0-windows\Lab4_Receiver.dll
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\bin\Debug\net10.0-windows\Lab4_Receiver.pdb
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\obj\Debug\net10.0-windows\Lab4_Receiver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\obj\Debug\net10.0-windows\Lab4_Receiver.AssemblyInfoInputs.cache
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\obj\Debug\net10.0-windows\Lab4_Receiver.AssemblyInfo.cs
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\obj\Debug\net10.0-windows\Lab4_Receiver.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\obj\Debug\net10.0-windows\Lab4_Receiver.dll
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\obj\Debug\net10.0-windows\refint\Lab4_Receiver.dll
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\obj\Debug\net10.0-windows\Lab4_Receiver.pdb
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\obj\Debug\net10.0-windows\Lab4_Receiver.genruntimeconfig.cache
+C:\Users\Asus\OneDrive\Desktop\uni\технології обчислень\Lab4_Receiver\obj\Debug\net10.0-windows\ref\Lab4_Receiver.dll
